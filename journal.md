@@ -43,10 +43,17 @@ agreed on a design, which has an about 5 degrees drop, with sharp edges, excludi
 This journey has been educational for both of us. I finally managed to design something with a software that is not TinkerCAD, I also learned how 
 to design a PCB(using KiCAD obviously) while my girlfriend could see the process of creating something with our own hands and not just lifting it from a shelf. 
 She also tried pcb and 3D designing and she helped me with her goofy sketches. With the knowledge aquired here, we both look forward to start working on bigger projects of our own.
-
-Thank you for following us along, and for reading! :)>
+>
 **Total time spent: 2h**
 
-##October 18:"migrating"
-KEEB got migrated to Fabricate soo, I have to alter some files, plus some of the items we chose are unavaible now so I made a new BOM
+##October 18:<migrating>
+<day 8,
+KEEB got migrated to Fabricate soo, I have to alter some files, plus some of the items we chose are unavaible now so I made a new BOM>
 **Total time spent: 1h**
+
+##December 22:<firmware>
+<day 9,
+FINALLY the holidays have came and I can finish this project. Because of the migration, I have to make the firmware before submitting, so I did that. I opted for QMK firmware, took my schematics, and created a firmware which I REALLY hope works,
+but we'll find out when I can actually test it. Only thing left was cleaning up this repo and submitting my project!
+
+Thank you for following us along, and for reading!>
